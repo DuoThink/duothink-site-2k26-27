@@ -1,0 +1,20 @@
+/* Only the existing Cavora menu logo. All other template styling is unchanged. */
+html[data-architecture="cavora"] nav .framer-UikRT img {
+  content:url('/sites/cavora/brand/logo-white.png');
+  object-fit:contain!important;
+}
+html[data-architecture="cavora"] nav .framer-UikRT img[src*="8CHGjwsnva2ocvvI1ES2OCMNUI"] {
+  content:url('/sites/cavora/brand/logo-gold.png');
+}
+html[data-architecture="cavora"] nav .framer-UikRT.framer-71ko7g,
+html[data-architecture="cavora"] nav div[class$="-container"]:has(>a.framer-UikRT) {
+  width:220px!important;
+  height:53px!important;
+}
+@media(max-width:809px) {
+  html[data-architecture="cavora"] nav .framer-UikRT.framer-71ko7g,
+  html[data-architecture="cavora"] nav div[class$="-container"]:has(>a.framer-UikRT) {
+    width:175px!important;
+    height:42px!important;
+  }
+}
